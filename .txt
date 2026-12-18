@@ -1,0 +1,21 @@
+PERSONAL FINANCE TRACKER
+Project Description:
+
+Personal Finance Tracker is a web-based application designed to help users manage their daily income and expenses. It allows users to record transactions, monitor spending habits, track savings, and view their financial activities. The system helps users maintain a budget and improve their money management skills.
+
+Main Features:
+1. Income Tracking
+2. Expense Management
+3. Budget Planning
+4. Savings Tracking
+5. Transaction History
+6. Monthly Financial Reports
+Technologies Used:
+- HTML
+- CSS
+- JavaScript
+- Python
+- MySQL
+Objective:
+
+To develop a simple and user-friendly application that helps individuals track their income, manage expenses, and maintain better financial control.
